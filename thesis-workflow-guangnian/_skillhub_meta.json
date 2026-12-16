@@ -1,0 +1,18 @@
+{
+  "name": "专业论文写作Skill",
+  "version": "1.1.8",
+  "display_name": "专业论文写作Skill",
+  "display_name_en": "guangnian-thesis-writing",
+  "examples_zh": [
+    "根据我的研究方向和现有材料比较三个论文选题，并写出首选题的开题报告和论文大纲",
+    "读取这些论文，按研究方法和结论整理文献矩阵，起草文献综述并标明每项依据的位置",
+    "按导师批注和查重报告修改这一章，核对引文与参考文献，列出实际改动和待补材料"
+  ],
+  "examples_en": [
+    "Compare three thesis topics using my research materials, then write a proposal and outline for the best fit",
+    "Read these papers, build a literature matrix by methods and findings, and draft a review with traceable support",
+    "Revise this chapter using supervisor feedback and the similarity report, check citations, and list changes and evidence gaps"
+  ],
+  "description_zh": "论文写作全流程，基于真实材料和可核验来源辅助本科毕业论文、硕士论文、博士论文、学位论文、课程论文、期刊论文、SCI论文与学术投稿。覆盖论文选题、开题报告、研究方案、问卷与访谈、论文提纲与大纲、文献检索整理、文献综述、论文初稿与章节写作、摘要、研究方法、结果讨论；中文论文润色、英文学术润色、论文翻译、论文修改、参考文献格式、引用核对、论文格式与排版、查重报告分析、基于来源的论文降重、AI检测报告解读；落实导师批注，支持选刊投稿、Cover Letter、审稿意见回复、论文返修及答辩PPT、讲稿和问答。先核对论据、引文与结论，不编造文献、数据或研究过程，不承诺查重率、AI检测率、录用或答辩通过。",
+  "description_en": "Evidence-grounded thesis and academic writing support for proposals, literature reviews, manuscript drafting, bilingual editing, citations, similarity-report revision, journal submission, reviewer responses and defense preparation. Uses supplied materials and verifiable sources without fabricating research or references."
+}
